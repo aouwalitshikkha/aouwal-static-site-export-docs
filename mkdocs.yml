@@ -1,0 +1,25 @@
+site_name: Aouwal Static Site Export
+site_url: https://aouwal-static-site-export.readthedocs.io/
+docs_dir: docs
+theme:
+  name: readthedocs
+  navigation_depth: 3
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Screens:
+      - Overview: screens/overview.md
+      - Export: screens/export.md
+      - Compare: screens/compare.md
+      - Log: screens/log.md
+      - History: screens/history.md
+      - Settings: screens/settings.md
+      - Deploy: screens/deploy.md
+      - Diagnostics: screens/diagnostics.md
+      - Help: screens/help.md
