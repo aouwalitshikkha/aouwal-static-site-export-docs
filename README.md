@@ -12,6 +12,7 @@ mkdocs.yml           # site config (readthedocs theme) and navigation
 requirements.txt     # mkdocs<2
 docs/
   index.md           # home: overview, requirements, install, first export
+  release-notes.md   # what changed in each plugin release (current: 2.5.0)
   screens/           # one page per plugin screen
     overview.md
     export.md
@@ -24,9 +25,10 @@ docs/
     help.md
   guides/            # export lifecycle, changed-only exports, static mode,
                      # automatic exports, WP-CLI, REST API, deployment APIs,
-                     # generated files, content processing, network & security,
-                     # hooks & filters, compatibility, troubleshooting, FAQ,
-                     # data & uninstall, developer guide
+                     # generated files, content processing (incl. SEO plugin
+                     # tags), network & security, hooks & filters, compatibility,
+                     # compatibility report, troubleshooting, FAQ, data &
+                     # uninstall, developer guide
   images/            # screenshots used by the pages
 ```
 
